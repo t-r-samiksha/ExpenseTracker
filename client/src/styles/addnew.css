@@ -1,0 +1,27 @@
+.addbtn{
+    color: #6C63FF;
+    margin: 0;
+}
+.addcontainter{
+    font-family: Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    align-items: center;
+    /* background: #000; */
+    width: 104px;
+    transition: all 0.2s ease-in-out;
+}
+.plusicon{
+    color: white;
+    background: #6C63FF;
+    display: inline;
+    padding: 3px;
+    border-radius: 50%;
+    margin: 0;
+    padding-left: 6px;
+    padding-right: 6px;
+    padding-bottom: 4px;
+    margin-right: 12px;
+}
+.addcontainter:hover{
+    transform: scale(1.05);
+}

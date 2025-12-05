@@ -1,0 +1,29 @@
+.homecardcomponent{
+    /* background: #535e8f8d; */
+    width: 160px;
+    border-radius: 16px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-left: 28px;
+    padding-right: 28px;
+    padding-top: 2px;
+    box-shadow: 0px 4px 8px rgba(179, 178, 178, 0.412);
+    /* font-weight: 400; */
+
+    margin-top: 12px;
+}
+.top{
+    font-size: 18px;
+}
+.hpart{
+    display: flex;
+    /* gap: 120px; */
+    justify-content: space-between;
+    
+}
+.innercomp,.hmoney{
+    margin-top: 0;
+}
+.hmoney{
+    color: #6C63FF;
+    font-weight: 450;
+}

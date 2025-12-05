@@ -1,0 +1,72 @@
+.goalitem{
+    display: flex;
+    background-color: #ffffff;
+    width: 430px;
+    border-radius: 16px;
+    gap: 16px;
+    padding: 5px;
+    box-shadow: 0px 4px 8px rgba(179, 178, 178, 0.412);
+    font-family: Tahoma, Geneva, Verdana, sans-serif;
+    align-items: center;
+    padding-left: 12px;
+}
+
+.goaltext{
+    font-size: 18px;
+    padding-left: 5px;
+    width: 160px;
+    font-family: 'poppins';
+    font-weight: 500;
+}
+
+.cpart{
+    color: rgb(143, 142, 142);
+    line-height: 30px;
+    margin-right: 14px;
+}
+
+.cmoney{
+    font-size: 18px;
+    margin: 0;
+}
+.cparttitle{
+    margin: 0;
+}
+.savebtn{
+    opacity: 0;
+    padding: 0;
+    margin: 0;
+    transition: all 0.2s ease-in-out;
+    background-color: #4a6cf7;
+  color: #fff;
+  /* padding: 12px 18px; */
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 0px;
+  /* font-family: 'poppins'; */
+}
+.goalitem:hover + .savebtn,.savebtn:hover{
+  /* background-color: #4a6cf7;
+  color: #fff;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center; */
+   padding: 12px 18px;
+  opacity: 1;
+  height: 43px;
+}
+

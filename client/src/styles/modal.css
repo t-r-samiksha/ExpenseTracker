@@ -1,0 +1,127 @@
+.modal-overlay {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw; height: 100vh;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  font-family: 'Poppins', sans-serif;
+}
+
+.modal-content {
+  background: #f7f8fd;
+  border-radius: 20px;
+  padding: 30px 40px;
+  width: 520px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  position: relative;
+  padding-right: 40px;
+  /* line-height: 12px; */
+  padding-top: 40px;
+  padding-bottom: 40px;
+  padding-right: 100px;
+}
+.wexp{
+    margin-top: 0;
+}
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #444;
+}
+
+.landr {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.l img {
+  height: 180px;
+}
+
+.r {
+  flex: 1;
+}
+
+.r h2 {
+  margin: 0 0 8px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.r p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 16px;
+}
+
+.r input,
+.r select {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+  border: 1px solid #dcdde1;
+  border-radius: 10px;
+  outline: none;
+  font-size: 14px;
+  background-color: white;
+}
+.r input{
+    width: 90%;
+}
+.r button ,.upload-label{
+  background-color: #4a6cf7;
+  color: #fff;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.r button::after,.upload-label::after {
+  content: '→';
+  margin-left: 10px;
+}
+.or{
+    text-align: center;
+}
+
+.upload-label{
+  width: 88.5%;
+  font-weight: 400;
+}
+/* .upload-label {
+  display: inline-block;
+  background-color: #4f6bed; 
+  color: white;
+  padding: 12px 28px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  text-align: center;
+} */
+
+/* .upload-label:hover {
+  background-color: #3c54c4;
+}
+
+.upload-label .arrow {
+  margin-left: 8px;
+} */

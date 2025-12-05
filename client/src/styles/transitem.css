@@ -1,0 +1,27 @@
+.transactionitem{
+    background: #ffffff;
+    display: flex;
+    gap: 22px;
+    box-shadow: 0px 2px 0px rgba(204, 204, 204, 0.505);
+    /* border-radius: 12px; */
+    justify-content: space-between;
+    padding: 10px;
+    font-family: 'poppins';
+    padding-left: 30px;
+    padding-right: 30px;
+    border-radius: inherit;
+    margin-bottom: 2px;
+}
+
+.small{
+    font-size: 15px;
+    color: #888888;
+}
+.category{
+    padding: 5px;
+    border-radius: 12px;
+}
+.transicon{
+    padding: 5px;
+    border-radius: 8px;
+}

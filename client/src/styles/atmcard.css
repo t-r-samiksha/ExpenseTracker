@@ -1,0 +1,30 @@
+.atmcardcontainer{
+    /* background: linear-gradient(135deg, #5e123b, #8d0e4f, #c91a65); */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 355px;
+    padding: 16px;
+    border-radius: 20px;
+    padding-left: 34px;
+    box-shadow: 0px 4px 8px rgba(205, 205, 205, 0.677);
+    line-height: 22px;
+    color: white;
+    font-family: 'poppins';
+    margin-bottom: 23px;
+}
+.imgandp{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.code{
+    margin: 0;
+}
+.atmmoney{
+    font-weight: 600;
+    font-size: 20px;
+    margin-bottom: 2px;
+}
+.bal{
+    /* opacity: 0.7; */
+    margin-top: 7px;
+}

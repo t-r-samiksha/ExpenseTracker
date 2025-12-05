@@ -1,0 +1,65 @@
+.ieschart-container {
+  width: 300px;
+  background: white;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  font-family: 'poppins';
+  padding-top: 44px;
+  padding-bottom: 55px;
+}
+.topcotainer{
+  padding-top: 10px;
+  margin-left: 34px;
+}
+
+.ieschart-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+/* .donutcontainer{
+  padding-bottom: 37px;
+} */
+.iesdonut-wrapper {
+  position: relative;
+  height: 200px;
+  /* padding-bottom: 37px; */
+}
+
+.iesdonut-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.ieslegend {
+  margin-top: 44px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.ieslegend-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ieslegend-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.ieslegend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}

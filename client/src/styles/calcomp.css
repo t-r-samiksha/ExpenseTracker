@@ -1,0 +1,21 @@
+.calcompcontainer{
+    height: 55px;
+    background: #ffffff;
+    padding: 12px;
+    border-radius: 12px;
+    margin-top: 12px;
+    display: flex;
+    font-family: 'poppins';
+    color: rgb(87, 87, 87);
+    /* text-align: left; */
+}
+.sideline{
+    height: 100%;
+    background: #00000080;
+    width: 2px;
+    margin-right: 12px;
+}
+.calcomptitle,.calcompdata{
+    margin-top: 2px;
+    margin-bottom: 0;
+}

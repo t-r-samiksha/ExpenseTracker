@@ -1,0 +1,15 @@
+.savingcontainer{
+    /* box-shadow: 0 4px 8px rgba(128, 128, 128, 0.197); */
+    margin-top: 34px;
+    /* background-color: rgb(254, 255, 255); */
+    margin-left: 15px;
+    /* width: 100px; */
+    margin-bottom: 63px;
+}
+.applycontainer{
+    background-color: rgb(254, 255, 255);
+    box-shadow: 0 4px 10px rgba(128, 128, 128, 0.197);
+    border-radius: 12px;
+    padding: 20px;
+    padding-top: 30px;
+}

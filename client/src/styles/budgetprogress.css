@@ -1,0 +1,134 @@
+.budget-container {
+  background: #fff;
+  margin-left: 8px;
+  margin-top: 10px;
+  font-family: 'poppins';
+}
+.budgetcontent{
+    /* background: #f9f9ff; */
+    background: linear-gradient(to right, #2c2c54, #6C63FF);
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    padding: 24px;
+    width: 700px;
+}
+.budget-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.budget-subtitle {
+  font-size: 0.9rem;
+  color: #888;
+  margin: 0;
+}
+
+.budget-main-value ,.budget-main-value-input{
+  font-size: 2.5rem;
+  font-weight: bold;
+  /* color: #111; */
+  color: white;
+  margin-top: 4px;
+  width: 100px;
+  /* background: #f9f9ff; */
+  border: none;
+  margin-bottom: 0;
+  background-color: inherit;
+}
+
+/* .budget-main-value-input{
+  width: fit-content;
+} */
+
+.green-change {
+  color: #22c55e;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.time-btn {
+  font-size: 0.9rem;
+  background: #f1f5f9;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  color: #555;
+  cursor: pointer;
+}
+
+.budget-progressbar {
+  display: flex;
+  height: 8px;
+  margin: 16px 0;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+/* .bar {
+  height: 100%;
+} */
+
+/* .purple {
+  background-color: #7c3aed;
+} */
+.cyan {
+  background-color: #fefefe;
+  /* background: linear-gradient(to right, #2c2c54, #6C63FF); */
+  /* background-color: #b0b0d4; */
+}
+.yellow {
+  /* background-color: #b0b0d4; */
+  background-color: #b0b0d47d;
+}
+/* .indigo {
+  background-color: #4f46e5;
+} */
+
+.budget-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.budget-card {
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 12px;
+}
+
+.budget-label {
+  font-size: 0.85rem;
+  color: #555;
+  margin-bottom: 4px;
+}
+
+.budget-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.budget-value {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #222;
+}
+
+.budget-change.green {
+  color: #22c55e;
+  font-weight: 500;
+}
+
+.budget-change.red {
+  color: #ef4444;
+  font-weight: 500;
+}
+.expensecardtitle.bud{
+    margin-left: 12px;
+}
+.white{
+  color: white;
+}

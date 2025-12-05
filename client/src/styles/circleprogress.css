@@ -1,0 +1,32 @@
+.circular-progress-container {
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.circular-progress {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: conic-gradient(#6488ea 0deg, #e5e7eb 0deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.circular-label {
+  position: absolute;
+  font-size: 16px;
+  font-weight: bold;
+  color: #555;
+  background-color: rgb(255, 255, 255);
+  padding: 10px;
+  border-radius: 50%;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}

@@ -1,0 +1,44 @@
+.isimg{
+    height: 40px;
+    margin-right: 24px;
+}
+.income-source{
+    display: flex;
+    align-items: center;
+    font-family: 'poppins';
+    justify-content: space-between;
+    padding-left: 23px;
+    padding-right: 23px;
+    box-shadow: 0 4px 8px rgba(150, 150, 150, 0.496);
+    color: white;
+    width: 740px;
+    background: linear-gradient(to right, #2c2c54, #6C63FF);
+}
+.issource{
+    font-weight: 600;
+    font-size: 18px;
+    margin-bottom: 0;
+    margin-top: 10px;
+}
+.istype{
+    background-color: rgba(253, 253, 253, 0.396);
+    padding: 4px;
+    border-radius: 12px;
+}
+.imgandsalandtype{
+    display: flex;
+    align-items: center;
+}
+.ismoney{
+    font-size: 20px;
+    font-weight: 600;
+    margin-right: 23px;
+}
+.trash-icon{
+    opacity: 0;
+
+}
+.income-source:hover .trash-icon{
+    opacity: 1;
+    cursor: pointer;
+}

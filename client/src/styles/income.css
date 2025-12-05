@@ -1,0 +1,18 @@
+.incomecontainer{
+   padding-left: 53px;
+    padding-right: 53px;
+}
+/* deleteit */
+.income-sources-list {
+  padding: 20px;
+  margin-top: 10px;
+}
+
+.income-source {
+  background-color: #f5faff;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #333;
+}

@@ -1,0 +1,27 @@
+.minicardcompcontainer{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    width: 300px;
+}
+.expensecardtitle{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+  /* font-family: 'poppins'; */
+  color: #555;
+  font-size: large;
+  padding-left: 4px;
+  margin-bottom: 20px;
+  /* text-align:left; */
+}
+.expensecardcontainer{
+    
+    /* background-color: rgb(234, 237, 243); */
+    width: 350px;
+    padding: 20px;
+    padding-top: 5px;
+    border-radius: 12px;
+    padding-left: 0;
+    /* margin-top: 22px; */
+    /* margin: 0; */
+    /* box-shadow: 0 4px 8px rgba(189, 189, 189, 0.308); */
+}

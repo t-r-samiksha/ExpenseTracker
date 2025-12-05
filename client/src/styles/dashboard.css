@@ -1,0 +1,229 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+.title {
+  font-size: 34px;
+  font-family: Tahoma, Geneva, Verdana, sans-serif;
+  margin: 20px 0 10px 20px;
+}
+
+.welcomecard {
+  font-size: 18px;
+  color: #555;
+  margin-left: 20px;
+  margin-bottom: 20px;
+  font-family: 'Arial Narrow', Arial, sans-serif;
+  margin-top: 0;
+  line-height: 5px;
+  letter-spacing: 5px;
+}
+
+.dashboard-container {
+  /* background: linear-gradient(to right, #e0e7ff, #f3e8ff); */
+  padding-left: 53px;
+  padding-right: 40px;
+  color: #555;
+}
+
+.dashlayout{
+  display: flex;
+  margin-top: 37px;
+}
+/* 
+.cardcomholder{
+  margin-top: 27px;
+} */
+.homecardcontainer{
+  /* background-color: #d5d5d598; */
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+   gap: 10px;
+   width: 450px;
+   
+  
+}
+.otherdet{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin: 35px 0 10px 20px;
+  color: #555;
+  font-size: large;
+}
+.showmore{
+  all: unset;
+  width: 425px;
+  text-align: center;
+  /* background: #ffffff; */
+  padding: 8px 10px;
+  box-shadow: 0px 4px 8px rgba(179, 178, 178, 0.708);
+  border-radius: 8px;
+  margin-top: 12px;
+  color: #6C63FF;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: all 0.3s ease;
+  margin-top: 15px;
+
+}
+.showmore:hover {
+  background-color: #6C63FF; 
+  color: white; 
+  cursor: pointer; 
+  transition: all 0.3s ease; 
+  transform: translateY(-2px); 
+  box-shadow: 0px 6px 12px rgba(108, 99, 255, 0.4); 
+}
+
+.otherdetcontainer{
+  margin-bottom: 50px;
+}
+
+.goalcompcontainer{
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 450px;
+  /* background: #000; */
+}
+.goalheader{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.goaltitle{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  /* font-family: 'poppins'; */
+  color: #555;
+  font-size: large;
+  padding-left: 24px;
+  margin-bottom: 9px;
+}
+
+.goalscontainer{
+  width: 450px;
+  /* font-family: "poppins",sans-serif; */
+}
+.lasttransactions {
+  width: 600px;
+  /* margin-top: 25px; */
+  padding: 20px;
+  padding-top: 0;
+  padding-left: 30px;
+}
+.goaltitle.trans{
+  margin: 0;
+  margin-bottom: 20px;
+  padding-left: 0;
+}
+
+ .transcont{
+  list-style: none;
+  padding-left: 0;
+ }
+.showmore.s600{
+  width: 600px;
+}
+.date{
+  font-family: 'poppins';
+}
+.tct{
+  font-family: 'poppins';
+}
+.transconttitle{
+  display: flex;
+  justify-content: space-between;
+  padding-right: 20px;
+}
+.goaltitle.exp{
+  padding-left: 35px;
+}
+.expenditurereview{
+  padding-left: 30px;
+}
+.third{
+  background-color: #6C63FF;
+  width: 100%;
+  margin-left: 30px;
+  background: linear-gradient(135deg, #5f35f5, #2f2b7a);
+  color: white;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 4px 8px rgba(172, 171, 173, 0.3);
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+.goaltitle.profile{
+  color: white;
+  /* margin: 0; */
+  padding: 0;
+}
+ /* Profile section styles */
+/* .third {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(135deg, #5f35f5, #5e59c6);
+  border-radius: 1rem;
+  padding: 2rem;
+  color: white;
+  box-shadow: 0 4px 8px rgba(172, 171, 173, 0.3);
+  min-width: 280px;
+} */
+
+.profilepic {
+  border-radius: 50%;
+  margin: 20px 0;
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border: 3px solid #ffffffcc;
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.2);
+}
+
+.name {
+  font-size: 22px;
+  font-weight: 600;
+  margin-top: 10px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.annualincome {
+  font-size: 18px;
+  margin-top: 5px;
+  font-family: 'Poppins', sans-serif;
+  opacity: 0.9;
+}
+
+.pair{
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  font-family: Tahoma, Geneva, Verdana, sans-serif;
+  /* background-color: #2b296a; */
+  margin-bottom: 2px;
+  box-shadow: 0 4px 0px rgb(36, 36, 127);
+  padding-left: 10px;
+  padding-right: 10px;
+}
+.logout{
+  all: unset;
+  width: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  padding: 10px;
+  background-color: #5f35f5;
+  border-radius: 12px;
+  margin-top: auto; 
+  /* position: sticky; */
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  /* margin-bottom: 40px; */
+}
+.logout:hover{
+  background: #ffffff;
+  color: #2f2b7a;
+  box-shadow: 2px 2px 10px rgba(255, 255, 255, 0.33);
+}
+/* .label{
+  color: white;
+  font-family: 'poppins';
+} */

@@ -1,0 +1,70 @@
+.modeloverlay{
+    position: fixed;
+    top: 0; left: 0;
+    width: 100vw; height: 100vh;
+    background: rgba(0, 0, 0, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+    font-family: 'Poppins', sans-serif;
+}
+.modelcontent{
+    position: relative;
+    padding: 15px;
+    background: #fff;
+    background: #f7f8fd;
+    border-radius: 20px;
+    padding: 30px 40px;
+    width: 320px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    position: relative;
+    padding-right: 40px;
+    /* line-height: 12px; */
+    padding-top: 40px;
+    padding-bottom: 40px;
+    padding-right: 100px;
+    /* height: 120px;
+    width: 200px; */
+}
+.closebtn{
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #444;
+}
+.goalthink{
+    margin-top: 0;
+}
+.modelcontent input ,.modelcontent select {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+  border: 1px solid #dcdde1;
+  border-radius: 10px;
+  outline: none;
+  font-size: 14px;
+  background-color: white;
+}
+.modelcontent select{
+  width: 110%;
+}
+.modelcontent .addgoal{
+  background-color: #4a6cf7;
+  color: #fff;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  width: 110%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
